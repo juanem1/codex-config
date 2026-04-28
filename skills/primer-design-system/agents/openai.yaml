@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Primer"
+  short_description: "Build UI with GitHub Primer"
+  default_prompt: "Use $primer-design-system to build this UI with GitHub Primer components and theming."

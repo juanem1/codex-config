@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality Check"
+  short_description: "Simplify, review, secure, and verify code changes"
+  default_prompt: "Run a quality check on the current code changes using simplify, code review, security best practices, and the project's test, lint, and build commands."
